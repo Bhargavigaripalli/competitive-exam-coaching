@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | Stackly Academy</title>
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="db-sidebar">
+      <div class="db-sidebar-logo">
+        <a href="index.html" class="logo">
+          <div class="logo-icon-box">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18"/><path d="M3 10h18"/><path d="M3 14h18"/><path d="M3 18h14"/>
+            </svg>
+          </div>
+          <span>STACKLY<span class="logo-highlight">.</span></span>
+        </a>
+      </div>
+
+      <ul class="db-menu">
+        <li class="db-menu-item active">
+          <a href="user-dashboard.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="404.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            <span>My Courses</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="404.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+            <span>Mock Tests</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="404.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <span>Study Planner</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="404.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span>Certificates</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="404.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <span>Profile</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="404.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            <span>Settings</span>
+          </a>
+        </li>
+        
+        <li class="db-menu-item logout">
+          <a href="login.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+            <span>Logout</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Main Workspace Content -->
+    <main class="db-main">
+      
+      <!-- Dashboard Header -->
+      <header class="db-header">
+        <div class="db-header-title">
+          <h1>Student Workspace</h1>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem;">Keep striving for excellence!</p>
+        </div>
+
+        <div class="db-header-actions">
+          <div class="db-hamburger">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </div>
+          
+          <div class="db-bell" id="bell-trigger">
+            <div class="db-bell-dot"></div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </div>
+
+          <div class="db-profile-badge">
+            <div style="width: 44px; height: 44px; border-radius: var(--radius-md); border:1px solid var(--border-color); background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; position: relative;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="Student Avatar" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+            </div>
+            <div style="display: flex; flex-direction: column;">
+              <span class="db-profile-name" id="student-name">Rahul Sharma</span>
+              <span class="db-profile-role">JEE Cohort B</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Welcome Banner with Dynamic Progress Ring -->
+      <section class="user-welcome-box">
+        <div class="user-welcome-text">
+          <h2 id="welcome-msg">Hey Rahul, prepare to excel!</h2>
+          <p>"Success is not final, failure is not fatal: it is the courage to continue that counts." Finish your Chemistry formulas workbook sprint today.</p>
+        </div>
+        <div class="user-progress-ring-wrapper">
+          <svg width="90" height="90">
+            <circle class="progress-ring-circle" cx="45" cy="45" r="36" />
+            <circle class="progress-ring-circle-active" cx="45" cy="45" r="36" data-percent="68" />
+          </svg>
+          <div class="progress-ring-text">68%</div>
+        </div>
+      </section>
+
+      <!-- Statistics Widgets -->
+      <section class="db-stats-grid">
+        <div class="db-stat-card">
+          <div class="db-stat-info">
+            <span class="db-stat-label">Enrolled Modules</span>
+            <span class="db-stat-value">4</span>
+          </div>
+          <div class="db-stat-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          </div>
+        </div>
+
+        <div class="db-stat-card">
+          <div class="db-stat-info">
+            <span class="db-stat-label">Avg Mock Score</span>
+            <span class="db-stat-value">84.2%</span>
+          </div>
+          <div class="db-stat-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+        </div>
+
+        <div class="db-stat-card">
+          <div class="db-stat-info">
+            <span class="db-stat-label">Cohort Rank</span>
+            <span class="db-stat-value">#12</span>
+          </div>
+          <div class="db-stat-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+        </div>
+
+        <div class="db-stat-card">
+          <div class="db-stat-info">
+            <span class="db-stat-label">Study Hours</span>
+            <span class="db-stat-value">148h</span>
+          </div>
+          <div class="db-stat-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Grid sections -->
+      <div class="db-sections-grid">
+        
+        <!-- Left: Score Progress Chart -->
+        <div style="display: flex; flex-direction: column; gap: 1.75rem;">
+          <div class="db-section-box">
+            <div class="db-section-header">
+              <span class="db-section-title">Mock Test Performance Analytics</span>
+              <span style="font-size: 0.8rem; color: var(--color-accent); font-weight: 600;">+4.5% vs last test</span>
+            </div>
+            <div class="chart-container" id="analytics-line-chart">
+              <!-- Rendered dynamically by js/dashboards.js -->
+            </div>
+          </div>
+
+          <!-- Achievements Badges panel -->
+          <div class="db-section-box">
+            <div class="db-section-header">
+              <span class="db-section-title">Unlocked Badges</span>
+            </div>
+            <div style="display: flex; gap: 1.25rem; flex-wrap: wrap;">
+              <!-- Badge 1 -->
+              <div style="display: flex; flex-direction: column; align-items: center; width: 80px; text-align: center;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(6,182,212,0.1); color: var(--color-accent); display: flex; align-items: center; justify-content: center; margin-bottom: 0.5rem; filter: drop-shadow(0 0 8px rgba(6,182,212,0.3)); border: 1px solid var(--color-accent);">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                </div>
+                <span style="font-size: 0.75rem; font-weight: 600; color: var(--color-text-primary);">Consistent</span>
+              </div>
+
+              <!-- Badge 2 -->
+              <div style="display: flex; flex-direction: column; align-items: center; width: 80px; text-align: center;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(124,58,237,0.1); color: var(--color-secondary); display: flex; align-items: center; justify-content: center; margin-bottom: 0.5rem; filter: drop-shadow(0 0 8px rgba(124,58,237,0.3)); border: 1px solid var(--color-secondary);">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+                <span style="font-size: 0.75rem; font-weight: 600; color: var(--color-text-primary);">Test Champ</span>
+              </div>
+
+              <!-- Badge 3 -->
+              <div style="display: flex; flex-direction: column; align-items: center; width: 80px; text-align: center;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(249,115,22,0.1); color: var(--color-warning); display: flex; align-items: center; justify-content: center; margin-bottom: 0.5rem; filter: drop-shadow(0 0 8px rgba(249,115,22,0.3)); border: 1px solid var(--color-warning);">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                </div>
+                <span style="font-size: 0.75rem; font-weight: 600; color: var(--color-text-primary);">Streak King</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Study Calendar + Leaderboard -->
+        <div style="display: flex; flex-direction: column; gap: 1.75rem;">
+          <!-- Study Planner Calendar -->
+          <div class="db-section-box" id="study-calendar">
+            <!-- Rendered by js/dashboards.js -->
+          </div>
+
+          <!-- Leaderboard widget -->
+          <div class="db-section-box">
+            <div class="db-section-header">
+              <span class="db-section-title">Cohort Leaderboard</span>
+            </div>
+            <div class="leaderboard-list">
+              <!-- Rank 1 -->
+              <div class="leaderboard-item">
+                <span class="lb-rank lb-rank-1">01</span>
+                <div style="width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color); font-size: 0.8rem; font-weight: 700; color: #f59e0b;">A</div>
+                <span class="lb-name">Amit Verma</span>
+                <span class="lb-score">96.8%</span>
+              </div>
+              
+              <!-- Rank 2 -->
+              <div class="leaderboard-item">
+                <span class="lb-rank lb-rank-2">02</span>
+                <div style="width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color); font-size: 0.8rem; font-weight: 700; color: #94a3b8;">S</div>
+                <span class="lb-name">Sarah Mathew</span>
+                <span class="lb-score">94.2%</span>
+              </div>
+
+              <!-- Rank 3 -->
+              <div class="leaderboard-item" style="box-shadow: 0 0 10px rgba(6,182,212,0.15); border-color: rgba(6,182,212,0.25);">
+                <span class="lb-rank lb-rank-3">12</span>
+                <div style="width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color); font-size: 0.8rem; font-weight: 700; color: var(--color-accent);">R</div>
+                <span class="lb-name">Rahul Sharma (You)</span>
+                <span class="lb-score">84.2%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/dashboards.js"></script>
+
+  <!-- Interactive dynamic user greeting from LocalStorage details -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const storedName = localStorage.getItem('userName');
+      const studentNameEl = document.getElementById('student-name');
+      const welcomeMsg = document.getElementById('welcome-msg');
+      
+      if (storedName) {
+        if (studentNameEl) studentNameEl.textContent = storedName;
+        if (welcomeMsg) welcomeMsg.textContent = `Hey ${storedName.split(' ')[0]}, prepare to excel!`;
+      }
+      
+      const bell = document.getElementById('bell-trigger');
+      if (bell) {
+        bell.addEventListener('click', () => {
+          if (window.showToast) {
+            window.showToast("Your math mock test analysis keys are evaluated.", "success");
+            const dot = bell.querySelector('.db-bell-dot');
+            if (dot) dot.remove();
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

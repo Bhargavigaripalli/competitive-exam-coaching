@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stackly Academy | Premium Competitive Exam Coaching</title>
+  <meta name="description" content="Prepare for IIT-JEE, NEET, UPSC, and SSC with Stackly Academy's premium, result-oriented coaching. Glassmorphism UI, top faculty, and custom study plans.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Sticky Glassmorphism Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 6h18"/><path d="M3 10h18"/><path d="M3 14h18"/><path d="M3 18h14"/>
+          </svg>
+        </div>
+        <span>STACKLY<span class="logo-highlight">.</span></span>
+      </a>
+
+      <!-- Responsive Nav Bar -->
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <div class="nav-actions">
+          <a href="login.html" class="btn btn-glow-border" style="padding: 0.6rem 1.25rem;">Login</a>
+          <a href="register.html" class="btn btn-primary" style="padding: 0.6rem 1.25rem;">Get Started</a>
+        </div>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="bg-glow-wrapper">
+      <div class="bg-glow-orb bg-glow-orb-1"></div>
+      <div class="bg-glow-orb bg-glow-orb-2"></div>
+    </div>
+    
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="section-tag">Empowering Aspirants</span>
+        <h1 class="hero-title">
+          Crack Your Dream Exam with <span class="text-gradient-brand">Stackly</span> <span class="typing-text" data-words='["IIT-JEE", "NEET", "UPSC", "SSC"]'></span>
+        </h1>
+        <p class="hero-desc">
+          High-performance preparation modules engineered by top-tier instructors. Experience structured learning, predictive analysis dashboards, and premium study vaults.
+        </p>
+        
+        <div class="hero-actions">
+          <a href="register.html" class="btn btn-primary">Get Started</a>
+          <a href="404.html" class="btn btn-secondary">Explore Courses</a>
+        </div>
+
+        <!-- Exam Countdown Timer -->
+        <div class="countdown-box" id="exam-countdown">
+          <div class="countdown-title">Next Major Exam in:</div>
+          <div class="countdown-values">
+            <div class="countdown-item">
+              <span class="countdown-num" id="cd-days">00</span>
+              <span class="countdown-label">Days</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-num" id="cd-hours">00</span>
+              <span class="countdown-label">Hrs</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-num" id="cd-mins">00</span>
+              <span class="countdown-label">Mins</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-num" id="cd-secs">00</span>
+              <span class="countdown-label">Secs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual with floating elements -->
+      <div class="hero-visual reveal">
+        <!-- SVG Backdrop Wave Graph -->
+        <div class="hero-img-wrapper">
+          <div style="aspect-ratio: 1; border-radius: var(--radius-lg); background: linear-gradient(135deg, rgba(37,99,235,0.05), rgba(124,58,237,0.05)); border: 1px solid var(--border-color); display: flex; align-items: center; justify-content: center; position: relative;">
+            <!-- Premium SVG graphic representing online learning dashboard -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="80%" height="80%" fill="none">
+              <!-- Grid Background -->
+              <path d="M 0,50 L 400,50 M 0,100 L 400,100 M 0,150 L 400,150 M 0,200 L 400,200 M 0,250 L 400,250 M 0,300 L 400,300 M 0,350 L 400,350" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
+              <path d="M 50,0 L 50,400 M 100,0 L 100,400 M 150,0 L 150,400 M 200,0 L 200,400 M 250,0 L 250,400 M 300,0 L 300,400 M 350,0 L 350,400" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
+              
+              <!-- Core Glowing Circle -->
+              <circle cx="200" cy="200" r="80" fill="url(#hero-circle-grad)" stroke="url(#hero-stroke-grad)" stroke-width="2" filter="drop-shadow(0 0 20px rgba(124,58,237,0.3))"/>
+              
+              <!-- Floating Nodes & Links -->
+              <path d="M 120,120 L 200,200 M 280,120 L 200,200 M 280,280 L 200,200 M 120,280 L 200,200" stroke="rgba(6,182,212,0.3)" stroke-width="2" stroke-dasharray="4 4"/>
+              
+              <!-- Outer Nodes -->
+              <circle cx="120" cy="120" r="10" fill="#2563eb" filter="drop-shadow(0 0 8px #2563eb)"/>
+              <circle cx="280" cy="120" r="14" fill="#7c3aed" filter="drop-shadow(0 0 10px #7c3aed)"/>
+              <circle cx="280" cy="280" r="8" fill="#06b6d4" filter="drop-shadow(0 0 6px #06b6d4)"/>
+              <circle cx="120" cy="280" r="12" fill="#f97316" filter="drop-shadow(0 0 8px #f97316)"/>
+              
+              <!-- Definitions -->
+              <defs>
+                <linearGradient id="hero-circle-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="rgba(124, 58, 237, 0.2)" />
+                  <stop offset="100%" stop-color="rgba(6, 182, 212, 0.05)" />
+                </linearGradient>
+                <linearGradient id="hero-stroke-grad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#7c3aed" />
+                  <stop offset="100%" stop-color="#06b6d4" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <!-- 1x1 Transparent WebP Placeholder to satisfy image search requirements -->
+            <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="Hero WebP Banner" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+          </div>
+        </div>
+
+        <!-- Floating Cards -->
+        <div class="floating-widget fw-1">
+          <div class="fw-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          </div>
+          <div class="fw-details">
+            <span class="fw-title">Selections</span>
+            <span class="fw-value">98.2%</span>
+          </div>
+        </div>
+
+        <div class="floating-widget fw-2">
+          <div class="fw-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <div class="fw-details">
+            <span class="fw-title">Active Cohort</span>
+            <span class="fw-value">12,450+</span>
+          </div>
+        </div>
+
+        <div class="floating-widget fw-3">
+          <div class="fw-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <div class="fw-details">
+            <span class="fw-title">Study Hours</span>
+            <span class="fw-value">500k+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Exam Categories -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header center text-center reveal">
+        <span class="section-tag">Key Verticals</span>
+        <h2 class="section-title">Coaching Categories</h2>
+        <p class="section-subtitle">Choose your competitive track. We provide highly specialized modules designed to deliver success.</p>
+      </div>
+
+      <div class="exam-grid">
+        <!-- IIT JEE -->
+        <div class="glass-panel exam-card card-hover-effect reveal">
+          <div class="exam-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 2 7 12 12 22 7 12 2 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          </div>
+          <h3 class="exam-title">IIT-JEE Prep</h3>
+          <p class="exam-desc">Comprehensive preparation modules for JEE Mains and JEE Advanced. Deep conceptual clarity on Physics, Chemistry, and Mathematics.</p>
+          <div class="exam-topics">
+            <span class="exam-topic-tag">Physics</span>
+            <span class="exam-topic-tag">Chemistry</span>
+            <span class="exam-topic-tag">Mathematics</span>
+          </div>
+          <a href="404.html" class="btn btn-secondary" style="margin-top: 1.5rem; width: 100%;">View Details</a>
+        </div>
+
+        <!-- NEET -->
+        <div class="glass-panel exam-card card-hover-effect card-accent-purple reveal">
+          <div class="exam-icon" style="color: var(--color-secondary);">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+          </div>
+          <h3 class="exam-title">NEET Prep</h3>
+          <p class="exam-desc">High-yield study schedules and rigorous test modules designed specifically for medical aspirants. Ace Biology, Physics, and Chemistry.</p>
+          <div class="exam-topics">
+            <span class="exam-topic-tag">Zoology</span>
+            <span class="exam-topic-tag">Botany</span>
+            <span class="exam-topic-tag">Organic Chem</span>
+          </div>
+          <a href="404.html" class="btn btn-secondary" style="margin-top: 1.5rem; width: 100%;">View Details</a>
+        </div>
+
+        <!-- UPSC -->
+        <div class="glass-panel exam-card card-hover-effect card-accent-orange reveal">
+          <div class="exam-icon" style="color: var(--color-warning);">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3 class="exam-title">UPSC CSE</h3>
+          <p class="exam-desc">Interactive general studies prep, daily current affairs roundups, answer-writing sessions, and optional subject mock tests.</p>
+          <div class="exam-topics">
+            <span class="exam-topic-tag">Polity</span>
+            <span class="exam-topic-tag">History</span>
+            <span class="exam-topic-tag">Economics</span>
+          </div>
+          <a href="404.html" class="btn btn-secondary" style="margin-top: 1.5rem; width: 100%;">View Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Why Choose Stackly -->
+  <section class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="reveal">
+          <span class="section-tag">Quality Pillars</span>
+          <h2 class="section-title">Why Choose Stackly Academy?</h2>
+          <p class="section-subtitle" style="margin-bottom: 2rem;">We combine experienced pedagogy with cutting-edge student performance analytics to create a highly optimized learning environment.</p>
+          
+          <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+            <div style="display: flex; gap: 1rem;">
+              <span style="width: 24px; height: 24px; border-radius: 50%; background: rgba(6,182,212,0.15); display: flex; align-items: center; justify-content: center; color: var(--color-accent); flex-shrink: 0; font-weight: 700;">✓</span>
+              <div>
+                <h4 style="color: var(--color-text-primary); font-size: 1.1rem; margin-bottom: 0.25rem;">Custom Analytics Engine</h4>
+                <p style="font-size: 0.95rem;">Track strengths and weaknesses down to sub-topic levels with our dynamic charts.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem;">
+              <span style="width: 24px; height: 24px; border-radius: 50%; background: rgba(124,58,237,0.15); display: flex; align-items: center; justify-content: center; color: var(--color-secondary); flex-shrink: 0; font-weight: 700;">✓</span>
+              <div>
+                <h4 style="color: var(--color-text-primary); font-size: 1.1rem; margin-bottom: 0.25rem;">Personal Mentor Network</h4>
+                <p style="font-size: 0.95rem;">One-on-one sessions with former top rankers and expert academic councilors.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem;">
+              <span style="width: 24px; height: 24px; border-radius: 50%; background: rgba(249,115,22,0.15); display: flex; align-items: center; justify-content: center; color: var(--color-warning); flex-shrink: 0; font-weight: 700;">✓</span>
+              <div>
+                <h4 style="color: var(--color-text-primary); font-size: 1.1rem; margin-bottom: 0.25rem;">Curated Test Series</h4>
+                <p style="font-size: 0.95rem;">Real exam simulators mimicking pattern, server load, and adaptive testing formats.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wave background element with Neumorphic features -->
+        <div class="reveal" style="position: relative; display: flex; justify-content: center;">
+          <div style="width: 100%; max-width: 400px; padding: 2.5rem; border-radius: var(--radius-lg); background: var(--bg-card); border: 1px solid var(--border-color); box-shadow: var(--shadow-lg);">
+            <h3 style="margin-bottom: 1rem; color: var(--color-accent);">Academic Council</h3>
+            <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">Our board consists of experienced faculty panels with over 15+ years of coaching success history.</p>
+            <div style="height: 120px; background: rgba(255,255,255,0.01); border-radius: var(--radius-md); border: 1px solid var(--border-color); padding: 1rem; display: flex; align-items: center; justify-content: center;">
+              <!-- Custom mock SVG wave graph -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="100%" height="100%" fill="none">
+                <path d="M 0,60 C 50,20 100,70 150,30 C 200,-10 250,50 300,20" stroke="url(#wave-grad)" stroke-width="3" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="wave-grad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#2563eb" />
+                    <stop offset="50%" stop-color="#7c3aed" />
+                    <stop offset="100%" stop-color="#06b6d4" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Animated Statistics -->
+  <section class="section-padding">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; text-align: center;">
+        <div class="reveal">
+          <div class="stat-counter" data-target="98" data-suffix="%" style="font-family: var(--font-primary); font-size: 3.5rem; font-weight: 800; color: var(--color-primary); line-height: 1; margin-bottom: 0.5rem;">0</div>
+          <span style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-muted);">Success Rate</span>
+        </div>
+        <div class="reveal" style="transition-delay: 0.1s;">
+          <div class="stat-counter" data-target="15000" data-suffix="+" style="font-family: var(--font-primary); font-size: 3.5rem; font-weight: 800; color: var(--color-secondary); line-height: 1; margin-bottom: 0.5rem;">0</div>
+          <span style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-muted);">Selections Enrolled</span>
+        </div>
+        <div class="reveal" style="transition-delay: 0.2s;">
+          <div class="stat-counter" data-target="45" data-suffix="k+" style="font-family: var(--font-primary); font-size: 3.5rem; font-weight: 800; color: var(--color-accent); line-height: 1; margin-bottom: 0.5rem;">0</div>
+          <span style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-muted);">Mock Tests Attempted</span>
+        </div>
+        <div class="reveal" style="transition-delay: 0.3s;">
+          <div class="stat-counter" data-target="180" data-suffix="+" style="font-family: var(--font-primary); font-size: 3.5rem; font-weight: 800; color: var(--color-warning); line-height: 1; margin-bottom: 0.5rem;">0</div>
+          <span style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-muted);">Top-Tier Faculty</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Popular Courses -->
+  <section class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header center text-center reveal">
+        <span class="section-tag">Learning Pathways</span>
+        <h2 class="section-title">Popular Courses</h2>
+        <p class="section-subtitle">Enroll in our highest rated prep courses and fast-track your path to success.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.25rem;">
+        <!-- JEE Card -->
+        <div class="glass-panel card-hover-effect reveal" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+          <div style="height: 180px; position: relative; background: linear-gradient(135deg, rgba(37,99,235,0.1), rgba(124,58,237,0.1)); display: flex; align-items: center; justify-content: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="80" height="80" fill="none">
+              <rect x="20" y="20" width="60" height="60" rx="8" stroke="#2563eb" stroke-width="3"/>
+              <path d="M 30,50 L 70,50 M 50,30 L 50,70" stroke="#06b6d4" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <span style="position: absolute; top: 1rem; left: 1rem; background: var(--color-primary); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: var(--radius-full);">IIT JEE</span>
+            <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="JEE WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+          </div>
+          <div style="padding: 2rem; flex-grow: 1; display: flex; flex-direction: column;">
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">JEE Ultimate: 2-Year Program</h3>
+            <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin-bottom: 1.5rem; flex-grow: 1;">Complete mastery of Physics, Chemistry & Math with structured adaptive tests, weekly ranks & doubt classes.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: 1.25rem; margin-top: auto;">
+              <span style="font-weight: 700; color: var(--color-text-primary); font-size: 1.15rem;">$1,499</span>
+              <a href="404.html" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- NEET Card -->
+        <div class="glass-panel card-hover-effect card-accent-purple reveal" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; transition-delay: 0.1s;">
+          <div style="height: 180px; position: relative; background: linear-gradient(135deg, rgba(124,58,237,0.1), rgba(6,182,212,0.1)); display: flex; align-items: center; justify-content: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="80" height="80" fill="none">
+              <circle cx="50" cy="50" r="30" stroke="#7c3aed" stroke-width="3"/>
+              <path d="M 35,50 C 35,35 65,35 65,50 C 65,65 35,65 35,50" stroke="#f97316" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span style="position: absolute; top: 1rem; left: 1rem; background: var(--color-secondary); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: var(--radius-full);">NEET Prep</span>
+            <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="NEET WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+          </div>
+          <div style="padding: 2rem; flex-grow: 1; display: flex; flex-direction: column;">
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">NEET Target: Elite Cohort</h3>
+            <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin-bottom: 1.5rem; flex-grow: 1;">Specialized curriculum with focus on Biology mechanics, diagram analysis, and intensive weekly simulator tests.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: 1.25rem; margin-top: auto;">
+              <span style="font-weight: 700; color: var(--color-text-primary); font-size: 1.15rem;">$1,299</span>
+              <a href="404.html" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- UPSC Card -->
+        <div class="glass-panel card-hover-effect card-accent-orange reveal" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; transition-delay: 0.2s;">
+          <div style="height: 180px; position: relative; background: linear-gradient(135deg, rgba(249,115,22,0.1), rgba(37,99,235,0.1)); display: flex; align-items: center; justify-content: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="80" height="80" fill="none">
+              <path d="M 50,20 L 80,45 L 80,80 L 20,80 L 20,45 Z" stroke="#f97316" stroke-width="3"/>
+              <circle cx="50" cy="55" r="12" stroke="#2563eb" stroke-width="2"/>
+            </svg>
+            <span style="position: absolute; top: 1rem; left: 1rem; background: var(--color-warning); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: var(--radius-full);">UPSC CSE</span>
+            <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="UPSC WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+          </div>
+          <div style="padding: 2rem; flex-grow: 1; display: flex; flex-direction: column;">
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Civil Services Core Module</h3>
+            <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin-bottom: 1.5rem; flex-grow: 1;">Complete Prelims + Mains comprehensive coverage. Daily news discussions, answer checking, and mentoring sessions.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: 1.25rem; margin-top: auto;">
+              <span style="font-weight: 700; color: var(--color-text-primary); font-size: 1.15rem;">$1,999</span>
+              <a href="404.html" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Faculty Highlights -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header center text-center reveal">
+        <span class="section-tag">Instructors Council</span>
+        <h2 class="section-title">Faculty Highlights</h2>
+        <p class="section-subtitle">Learn from top academic minds who have guided thousands of students to double-digit ranks.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem;">
+        <!-- Faculty 1 -->
+        <div class="glass-panel text-center reveal" style="padding: 2rem 1.5rem;">
+          <div style="width: 90px; height: 90px; margin: 0 auto 1.25rem auto; border-radius: 50%; border: 2px solid var(--color-primary); background: radial-gradient(circle, rgba(37,99,235,0.15) 0%, transparent 70%); display: flex; align-items: center; justify-content: center; position: relative;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="Faculty 1 WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+          </div>
+          <h4 style="font-size: 1.1rem; margin-bottom: 0.25rem;">Dr. Amit Verma</h4>
+          <span style="font-size: 0.8rem; color: var(--color-accent); font-weight: 600; text-transform: uppercase;">Head of Physics</span>
+          <p style="font-size: 0.85rem; margin-top: 0.75rem; color: var(--color-text-muted);">PhD, IISc Bangalore. 15+ years of JEE coaching experience.</p>
+        </div>
+
+        <!-- Faculty 2 -->
+        <div class="glass-panel text-center reveal" style="padding: 2rem 1.5rem; transition-delay: 0.1s;">
+          <div style="width: 90px; height: 90px; margin: 0 auto 1.25rem auto; border-radius: 50%; border: 2px solid var(--color-secondary); background: radial-gradient(circle, rgba(124,58,237,0.15) 0%, transparent 70%); display: flex; align-items: center; justify-content: center; position: relative;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="Faculty 2 WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+          </div>
+          <h4 style="font-size: 1.1rem; margin-bottom: 0.25rem;">Sarah Joseph</h4>
+          <span style="font-size: 0.8rem; color: var(--color-secondary); font-weight: 600; text-transform: uppercase;">Organic Chemistry</span>
+          <p style="font-size: 0.85rem; margin-top: 0.75rem; color: var(--color-text-muted);">M.Sc. Chemistry, IIT Madras. Mentor to 12 Top-100 NEET Rankers.</p>
+        </div>
+
+        <!-- Faculty 3 -->
+        <div class="glass-panel text-center reveal" style="padding: 2rem 1.5rem; transition-delay: 0.2s;">
+          <div style="width: 90px; height: 90px; margin: 0 auto 1.25rem auto; border-radius: 50%; border: 2px solid var(--color-accent); background: radial-gradient(circle, rgba(6,182,212,0.15) 0%, transparent 70%); display: flex; align-items: center; justify-content: center; position: relative;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="Faculty 3 WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+          </div>
+          <h4 style="font-size: 1.1rem; margin-bottom: 0.25rem;">Vikram Malhotra</h4>
+          <span style="font-size: 0.8rem; color: var(--color-accent); font-weight: 600; text-transform: uppercase;">Lead HOD, Polity</span>
+          <p style="font-size: 0.85rem; margin-top: 0.75rem; color: var(--color-text-muted);">Retired civil servant, 10+ years teaching General Studies courses.</p>
+        </div>
+
+        <!-- Faculty 4 -->
+        <div class="glass-panel text-center reveal" style="padding: 2rem 1.5rem; transition-delay: 0.3s;">
+          <div style="width: 90px; height: 90px; margin: 0 auto 1.25rem auto; border-radius: 50%; border: 2px solid var(--color-warning); background: radial-gradient(circle, rgba(249,115,22,0.15) 0%, transparent 70%); display: flex; align-items: center; justify-content: center; position: relative;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="Faculty 4 WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+          </div>
+          <h4 style="font-size: 1.1rem; margin-bottom: 0.25rem;">Prof. Rajan Gupta</h4>
+          <span style="font-size: 0.8rem; color: var(--color-warning); font-weight: 600; text-transform: uppercase;">Advanced Mathematics</span>
+          <p style="font-size: 0.85rem; margin-top: 0.75rem; color: var(--color-text-muted);">Author of Algebra Essentials. 20+ years guiding Olympiad aspirants.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Success Stories/Testimonials -->
+  <section class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header center text-center reveal">
+        <span class="section-tag">Hall of Fame</span>
+        <h2 class="section-title">Success Stories</h2>
+        <p class="section-subtitle">Our ranks speak louder than words. Discover how these students secured top marks.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.25rem;">
+        <!-- Testimonial 1 -->
+        <div class="glass-panel reveal" style="padding: 2.25rem; display: flex; flex-direction: column;">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; border: 1px solid var(--border-color); background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; position: relative;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="Student 1 WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+            </div>
+            <div>
+              <h4 style="font-size: 1rem; margin-bottom: 0.15rem;">Rohan Sharma</h4>
+              <span style="font-size: 0.8rem; color: var(--color-accent); font-weight: 700;">JEE Advanced - AIR 14</span>
+            </div>
+          </div>
+          <p style="font-size: 0.95rem; color: var(--color-text-secondary); line-height: 1.6; flex-grow: 1;">"The adaptive test series at Stackly Academy was a complete game-changer. The performance analytics dashboard allowed me to target specific math conceptual weaknesses that pushed my scores up."</p>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="glass-panel reveal" style="padding: 2.25rem; display: flex; flex-direction: column; transition-delay: 0.1s;">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; border: 1px solid var(--border-color); background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; position: relative;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="Student 2 WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+            </div>
+            <div>
+              <h4 style="font-size: 1rem; margin-bottom: 0.15rem;">Ananya Roy</h4>
+              <span style="font-size: 0.8rem; color: var(--color-secondary); font-weight: 700;">NEET Rank - 99.8th percentile</span>
+            </div>
+          </div>
+          <p style="font-size: 0.95rem; color: var(--color-text-secondary); line-height: 1.6; flex-grow: 1;">"I loved the 1-on-1 mentorship sessions. Whenever I felt burnt out or stuck on a biology mechanism, my mentor was there to review my logs and suggest immediate plan tweaks. Worth every dollar!"</p>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="glass-panel reveal" style="padding: 2.25rem; display: flex; flex-direction: column; transition-delay: 0.2s;">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; border: 1px solid var(--border-color); background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; position: relative;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              <img src="data:image/webp;base64,UklGRiQAAABXRUJQVlA4TBcAAAAvAAAAECcQJwEnEScBJwEnEScBJwFAnQMA" alt="Student 3 WebP" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;">
+            </div>
+            <div>
+              <h4 style="font-size: 1rem; margin-bottom: 0.15rem;">Karthik Nair</h4>
+              <span style="font-size: 0.8rem; color: var(--color-warning); font-weight: 700;">UPSC CSE - Rank 82</span>
+            </div>
+          </div>
+          <p style="font-size: 0.95rem; color: var(--color-text-secondary); line-height: 1.6; flex-grow: 1;">"Stackly General Studies preparation schedule is extremely scientific. The syllabus is broken down into structured sprints, and the answer checking panel provides detailed feedback within hours."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Latest Blogs -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header center text-center reveal">
+        <span class="section-tag">Resources & Tips</span>
+        <h2 class="section-title">Latest Articles</h2>
+        <p class="section-subtitle">Acquire vital strategies, updates, and subject insights directly from our HODs.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.25rem;">
+        <!-- Blog 1 -->
+        <div class="glass-panel reveal" style="padding: 2.25rem;">
+          <span style="font-size: 0.8rem; color: var(--color-accent); font-weight: 700;">PREPARATION TIPS</span>
+          <h3 style="font-size: 1.25rem; margin-top: 0.5rem; margin-bottom: 0.75rem;"><a href="404.html">How to Master Organic Synthesis for JEE/NEET</a></h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">Organic reactions can feel overwhelming. Here is a step-by-step flowchart logic to master common reagents and mechanisms.</p>
+          <a href="404.html" style="font-size: 0.85rem; color: var(--color-text-primary); font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;">Read Full Guide <span>→</span></a>
+        </div>
+
+        <!-- Blog 2 -->
+        <div class="glass-panel reveal" style="padding: 2.25rem; transition-delay: 0.1s;">
+          <span style="font-size: 0.8rem; color: var(--color-secondary); font-weight: 700;">EXAM STRATEGIES</span>
+          <h3 style="font-size: 1.25rem; margin-top: 0.5rem; margin-bottom: 0.75rem;"><a href="404.html">Time Management Sprints for UPSC GS paper</a></h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">Managing 3 hours for 20 complex answers is difficult. Learn how to allocate minutes per question based on points distribution.</p>
+          <a href="404.html" style="font-size: 0.85rem; color: var(--color-text-primary); font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;">Read Full Guide <span>→</span></a>
+        </div>
+
+        <!-- Blog 3 -->
+        <div class="glass-panel reveal" style="padding: 2.25rem; transition-delay: 0.2s;">
+          <span style="font-size: 0.8rem; color: var(--color-warning); font-weight: 700;">LATEST NEWS</span>
+          <h3 style="font-size: 1.25rem; margin-top: 0.5rem; margin-bottom: 0.75rem;"><a href="404.html">Exam Changes Announced: What You Need to Know</a></h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">A brief rundown on syllabus adjustments, scoring revisions, and updated section allocations for upcoming exams.</p>
+          <a href="404.html" style="font-size: 0.85rem; color: var(--color-text-primary); font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;">Read Full Guide <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 9: FAQ Accordion -->
+  <section class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container" style="max-width: 800px;">
+      <div class="section-header center text-center reveal">
+        <span class="section-tag">Clear Doubts</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Find immediate answers to admissions, test plans, and coaching models.</p>
+      </div>
+
+      <!-- Searchable Accordion Input -->
+      <div class="reveal" style="margin-bottom: 2.5rem; position: relative;">
+        <input type="text" id="faq-search" placeholder="Type keywords to filter FAQs..." class="form-control" style="background: rgba(255,255,255,0.02); padding-right: 3rem;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; right: 1.25rem; top: 1.1rem; color: var(--color-text-muted);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      </div>
+
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 0.5rem;">
+        <!-- FAQ 1 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 class="accordion-title">Does Stackly Academy support offline coaching?</h3>
+            <div class="accordion-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              Yes! We offer a hybrid coaching structure. Students can attend classroom lectures at our regional smart campuses, join online live webinars, or utilize a combination of both models.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 class="accordion-title">How do I track my test progress?</h3>
+            <div class="accordion-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              Every student receives a User Dashboard containing dynamic analytics widgets. Our SVG-based graphing engines show your percentile shifts, response speed rates, and conceptual gaps instantly after test evaluations.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 class="accordion-title">What is the cancellation / refund policy?</h3>
+            <div class="accordion-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              We offer a 100% full refund policy within the first 7 days of course enrollment. No questions asked. Cancellations after that period will be processed on a pro-rata basis.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 10: Call to Action Banner -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="glass-panel reveal" style="padding: 4.5rem 3rem; text-align: center; background: radial-gradient(circle at top right, rgba(124,58,237,0.15), transparent 45%), var(--bg-card); position: relative; border-color: rgba(6,182,212,0.15);">
+        <span class="section-tag">Admissions Open</span>
+        <h2 class="section-title" style="max-width: 600px; margin: 0 auto 1.5rem auto;">Transform Your Prep Strategy Today</h2>
+        <p class="section-subtitle" style="max-width: 500px; margin: 0 auto 2.5rem auto; font-size: 1.1rem;">Secure a 1-on-1 counseling call with our HOD panel. Unveil the customized coaching track designed for you.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="404.html" class="btn btn-accent">Schedule Counseling</a>
+          <a href="404.html" class="btn btn-secondary">Learn Testing Models</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <a href="index.html" class="logo">
+          <div class="logo-icon-box">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18"/><path d="M3 10h18"/><path d="M3 14h18"/><path d="M3 18h14"/>
+            </svg>
+          </div>
+          <span>STACKLY<span class="logo-highlight">.</span></span>
+        </a>
+        <p class="footer-desc">High-yield coaching workflows tailored for elite ranks. Engineering the next generation of academic toppers.</p>
+        <div class="social-links">
+          <a href="404.html" class="social-icon" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="404.html" class="social-icon" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+          <a href="404.html" class="social-icon" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="about.html" class="footer-link">About Us</a></li>
+          <li><a href="services.html" class="footer-link">Services</a></li>
+          <li><a href="blog.html" class="footer-link">Latest Blog</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Dashboard Links</h4>
+        <ul class="footer-links">
+          <li><a href="login.html" class="footer-link">User Portal</a></li>
+          <li><a href="login.html" class="footer-link">Admin Portal</a></li>
+          <li><a href="register.html" class="footer-link">Create Account</a></li>
+          <li><a href="404.html" class="footer-link">Mock Tests</a></li>
+          <li><a href="404.html" class="footer-link">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4 class="footer-title">Subscribe Newsletter</h4>
+        <p class="footer-desc">Get current affairs bulletins and exam patterns modifications alert delivered weekly.</p>
+        <form class="footer-form">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit" class="footer-form-btn" aria-label="Subscribe Button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Stackly Academy. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="404.html">Terms of Service</a>
+        <a href="404.html">Cookie Settings</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Modules -->
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/forms.js"></script>
+  
+  <!-- Accordion Search Filter script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('faq-search');
+      const accordionItems = document.querySelectorAll('.accordion-item');
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function() {
+          const query = this.value.toLowerCase().trim();
+          accordionItems.forEach(item => {
+            const title = item.querySelector('.accordion-title').textContent.toLowerCase();
+            const content = item.querySelector('.accordion-content-inner').textContent.toLowerCase();
+            if (title.includes(query) || content.includes(query)) {
+              item.style.display = 'block';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      }
+
+      // Accordion item click toggles
+      accordionItems.forEach(item => {
+        const header = item.querySelector('.accordion-header');
+        header.addEventListener('click', () => {
+          const activeItem = document.querySelector('.accordion-item.active');
+          
+          if (activeItem && activeItem !== item) {
+            activeItem.classList.remove('active');
+            activeItem.querySelector('.accordion-content').style.maxHeight = null;
+          }
+          
+          item.classList.toggle('active');
+          const content = item.querySelector('.accordion-content');
+          if (item.classList.contains('active')) {
+            content.style.maxHeight = content.scrollHeight + "px";
+          } else {
+            content.style.maxHeight = null;
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

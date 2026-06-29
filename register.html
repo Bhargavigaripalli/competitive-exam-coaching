@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | Stackly Academy</title>
+  <meta name="description" content="Register an account with Stackly Academy to access study planners, analytics, and elite competitive exam courses.">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body style="min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; padding: 2rem 1.25rem;">
+
+  <!-- Background Orbs -->
+  <div class="bg-glow-wrapper">
+    <div class="bg-glow-orb bg-glow-orb-1" style="top:-20%; left:-10%;"></div>
+    <div class="bg-glow-orb bg-glow-orb-2" style="bottom:-20%; right:-10%;"></div>
+  </div>
+
+  <div class="glass-panel reveal" style="width: 100%; max-width: 520px; padding: 3rem 2.5rem; position: relative;">
+    
+    <!-- Logo Header inside card -->
+    <div style="text-align: center; margin-bottom: 2rem;">
+      <a href="index.html" class="logo" style="justify-content: center; margin-bottom: 0.75rem;">
+        <div class="logo-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 6h18"/><path d="M3 10h18"/><path d="M3 14h18"/><path d="M3 18h14"/>
+          </svg>
+        </div>
+        <span>STACKLY<span class="logo-highlight">.</span></span>
+      </a>
+      <h1 style="font-size: 1.75rem; color: var(--color-text-primary); margin-bottom: 0.25rem;">Create Your Account</h1>
+      <p style="font-size: 0.9rem; color: var(--color-text-muted);">Access the elite performance coaching tracks.</p>
+    </div>
+
+    <!-- Registration Form -->
+    <form id="register-form" novalidate>
+      
+      <!-- Name -->
+      <div class="form-group">
+        <label class="form-label" for="reg-name">Full Name</label>
+        <div class="form-control-wrapper">
+          <input type="text" id="reg-name" class="form-control" placeholder="Only alphabets, max 16 chars" maxlength="20">
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label class="form-label" for="reg-email">Email Address</label>
+        <div class="form-control-wrapper">
+          <input type="email" id="reg-email" class="form-control" placeholder="name@email.com">
+        </div>
+      </div>
+
+      <!-- Mobile Number -->
+      <div class="form-group">
+        <label class="form-label" for="reg-mobile">Mobile Number</label>
+        <div class="form-control-wrapper">
+          <input type="tel" id="reg-mobile" class="form-control" placeholder="10-digit phone number" maxlength="12">
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label class="form-label" for="reg-password">Password</label>
+        <div class="form-control-wrapper">
+          <input type="password" id="reg-password" class="form-control" placeholder="Strong password">
+          <div class="password-toggle">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label class="form-label" for="reg-confirm">Confirm Password</label>
+        <div class="form-control-wrapper">
+          <input type="password" id="reg-confirm" class="form-control" placeholder="Re-type password">
+          <div class="password-toggle">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Terms & Conditions Checkbox -->
+      <label class="checkbox-group" style="align-items: center;">
+        <input type="checkbox" id="reg-terms">
+        <div class="checkbox-custom">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        <span class="checkbox-label">I agree to the <a href="404.html">Terms & Conditions</a> and privacy policies.</span>
+      </label>
+
+      <!-- Submit button -->
+      <button type="submit" class="btn btn-primary" style="width: 100%; margin-bottom: 1.5rem;">Create Account</button>
+      
+      <!-- Toggle Login -->
+      <p style="font-size: 0.9rem; text-align: center; color: var(--color-text-secondary);">Already have an account? <a href="login.html" style="color: var(--color-accent); font-weight: 600;">Sign In</a></p>
+    </form>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
