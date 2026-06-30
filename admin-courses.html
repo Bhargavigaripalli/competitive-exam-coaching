@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Stackly Academy</title>
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="db-sidebar">
+      <div class="db-sidebar-logo">
+        <a href="index.html" class="logo">
+          <div class="logo-icon-box">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18"/><path d="M3 10h18"/><path d="M3 14h18"/><path d="M3 18h14"/>
+            </svg>
+          </div>
+          <span>STACKLY<span class="logo-highlight">.</span></span>
+        </a>
+      </div>
+
+      <ul class="db-menu">
+        <li class="db-menu-item">
+          <a href="admin-dashboard.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="admin-students.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            <span>Students</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="admin-faculty.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <span>Faculty</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="admin-courses.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            <span>Courses</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="admin-payments.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+            <span>Payments</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="admin-analytics.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li class="db-menu-item">
+          <a href="admin-settings.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            <span>Settings</span>
+          </a>
+        </li>
+        
+        <li class="db-menu-item logout">
+          <a href="login.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+            <span>Logout</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Main Workspace Content -->
+    <main class="db-main">
+      <header class="db-header">
+        <div class="db-header-title">
+          <h1>COURSES MANAGEMENT</h1>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem;">Manage courses records and configurations.</p>
+        </div>
+      </header>
+      <section style="padding: 2rem;">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+    <div class="glass-panel" style="padding: 1.5rem; border-radius: var(--radius-md);">
+      <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--color-primary);">IIT JEE Target 2026</h3>
+      <p style="font-size: 0.85rem; color: var(--color-text-secondary); margin-bottom: 1rem;">Active Enrollments: 4,500</p>
+      <a href="404.html" class="btn btn-secondary" style="width: 100%; padding: 0.6rem; font-size: 0.9rem;">Edit Course</a>
+    </div>
+    <div class="glass-panel" style="padding: 1.5rem; border-radius: var(--radius-md);">
+      <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--color-accent);">NEET Foundation</h3>
+      <p style="font-size: 0.85rem; color: var(--color-text-secondary); margin-bottom: 1rem;">Active Enrollments: 6,200</p>
+      <a href="404.html" class="btn btn-secondary" style="width: 100%; padding: 0.6rem; font-size: 0.9rem;">Edit Course</a>
+    </div>
+  </div>
+</section>
+</main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/dashboards.js"></script>
+
+  <!-- Interactive Admin Bell toggle alerts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const bell = document.getElementById('bell-trigger');
+      if (bell) {
+        bell.addEventListener('click', () => {
+          if (window.showToast) {
+            window.showToast("You have 3 new notifications in your log feed.", "success");
+            const dot = bell.querySelector('.db-bell-dot');
+            if (dot) dot.remove(); // clear badge
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
+
+

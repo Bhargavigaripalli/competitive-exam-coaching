@@ -1443,3 +1443,119 @@
   50% { transform: translate(40px, -40px) scale(1.2); }
   100% { transform: translate(0, 0) scale(1); }
 }
+
+/* ── MOBILE RESPONSIVE OVERRIDES ─────────────────────────── */
+
+/* Stats 4-col grid */
+@media (max-width: 900px) {
+  .stats-grid-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 480px) {
+  .stats-grid-4 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Faculty 4-col grid */
+@media (max-width: 900px) {
+  .faculty-grid-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 480px) {
+  .faculty-grid-4 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Popular Courses 3-col grid */
+@media (max-width: 900px) {
+  [style*="grid-template-columns: repeat(3, 1fr)"] {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+@media (max-width: 580px) {
+  [style*="grid-template-columns: repeat(3, 1fr)"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Contact info cards 4-col */
+@media (max-width: 900px) {
+  [style*="grid-template-columns: repeat(4, 1fr)"] {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 480px) {
+  [style*="grid-template-columns: repeat(4, 1fr)"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Contact form + map grid */
+@media (max-width: 900px) {
+  [style*="grid-template-columns: 1fr 1.2fr"] {
+    grid-template-columns: 1fr !important;
+    gap: 2.5rem !important;
+  }
+}
+
+/* Hero section about/why section grid */
+@media (max-width: 900px) {
+  [style*="grid-template-columns: 1.1fr 0.9fr"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* DB Sections grid */
+@media (max-width: 768px) {
+  .db-sections-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* DB Stats grid */
+@media (max-width: 600px) {
+  .db-stats-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+@media (max-width: 400px) {
+  .db-stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Dashboard sidebar mobile: hide on small screens, show hamburger */
+@media (max-width: 768px) {
+  .db-sidebar {
+    position: fixed;
+    left: -100%;
+    top: 0;
+    height: 100vh;
+    z-index: 2000;
+    width: 260px;
+    transition: left var(--transition-normal);
+    overflow-y: auto;
+  }
+  .db-sidebar.open {
+    left: 0;
+  }
+  .db-main {
+    margin-left: 0 !important;
+  }
+  .db-hamburger {
+    display: flex !important;
+    cursor: pointer;
+  }
+}
+
+/* Prevent hero visual image overflow on small screens */
+@media (max-width: 576px) {
+  .hero-img-wrapper img {
+    max-height: 250px;
+    object-fit: cover;
+  }
+}
