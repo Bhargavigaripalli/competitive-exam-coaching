@@ -240,11 +240,7 @@
       const bell = document.getElementById('bell-trigger');
       if (bell) {
         bell.addEventListener('click', () => {
-          if (window.showToast) {
-            window.showToast("You have 3 new notifications in your log feed.", "success");
-            const dot = bell.querySelector('.db-bell-dot');
-            if (dot) dot.remove(); // clear badge
-          }
+          window.location.href = '404.html';
         });
       }
     });

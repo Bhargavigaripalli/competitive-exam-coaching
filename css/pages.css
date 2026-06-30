@@ -1504,7 +1504,8 @@
 
 /* Hero section about/why section grid */
 @media (max-width: 900px) {
-  [style*="grid-template-columns: 1.1fr 0.9fr"] {
+  [style*="grid-template-columns: 1.1fr 0.9fr"],
+  [style*="grid-template-columns: 1fr 1fr"] {
     grid-template-columns: 1fr !important;
   }
 }

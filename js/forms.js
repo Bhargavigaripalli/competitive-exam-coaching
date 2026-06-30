@@ -237,21 +237,40 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // 6. NEWSLETTER FOOTER FORM HANDLER
-  const newsletterForms = document.querySelectorAll('.footer-form');
-  newsletterForms.forEach(form => {
+   const newsletterForms = document.querySelectorAll('.footer-form');
+
+newsletterForms.forEach(form => {
     form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const input = form.querySelector('input');
-      if (input) {
-        const email = input.value.trim();
-        const err = validators.email(email);
-        if (!err) {
-          if (window.showToast) window.showToast('Thank you for subscribing!', 'success');
-          input.value = '';
-        } else {
-          if (window.showToast) window.showToast(err, 'error');
+
+        e.preventDefault();
+
+        const input = form.querySelector('input');
+
+        if (input) {
+
+            const email = input.value.trim();
+            const err = validators.email(email);
+
+            if (!err) {
+
+                if (window.showToast) {
+                    window.showToast('Thank you for subscribing!', 'success');
+                }
+
+                input.value = '';
+
+                setTimeout(() => {
+                    window.location.href = "404.html";
+                }, 2000);
+
+            } else {
+
+                if (window.showToast) {
+                    window.showToast(err, 'error');
+                }
+
+            }
         }
-      }
     });
-  });
+});
 });

@@ -115,9 +115,13 @@ document.addEventListener('DOMContentLoaded', () => {
       </svg>
     `;
 
-    // Add dynamic value hover effects
+    // Add dynamic value hover effects and click redirect
     const dots = container.querySelectorAll('.chart-dot');
     dots.forEach(dot => {
+      dot.style.cursor = 'pointer';
+      dot.addEventListener('click', () => {
+        window.location.href = '404.html';
+      });
       dot.addEventListener('mouseover', (e) => {
         const val = e.target.getAttribute('data-val');
         if (window.showToast) {
